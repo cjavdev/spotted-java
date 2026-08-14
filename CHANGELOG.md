@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.29.1 (2026-08-14)
+
+Full Changelog: [v0.29.0...v0.29.1](https://github.com/cjavdev/spotted-java/compare/v0.29.0...v0.29.1)
+
+### Bug Fixes
+
+* **docs:** link the javadoc badge so the version stays current after release ([a137fac](https://github.com/cjavdev/spotted-java/commit/a137facbfcba87846ab2ca37aa7ffd6a0a887a39))
+
+
+### Chores
+
+* **internal:** codegen related update ([c5f5d41](https://github.com/cjavdev/spotted-java/commit/c5f5d414e5d18703ddb28122fe9b042a2048b239))
+
 ## 0.29.0 (2026-07-18)
 
 Full Changelog: [v0.28.0...v0.29.0](https://github.com/cjavdev/spotted-java/compare/v0.28.0...v0.29.0)
