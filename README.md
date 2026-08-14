@@ -3,7 +3,7 @@
 <!-- x-release-please-start-version -->
 
 [![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.spotted/spotted-java)](https://central.sonatype.com/artifact/dev.cjav.spotted/spotted-java/0.29.0)
-[![javadoc](https://javadoc.io/badge2/dev.cjav.spotted/spotted-java/0.29.0/javadoc.svg)](https://javadoc.io/doc/dev.cjav.spotted/spotted-java/0.29.0)
+[![javadoc](https://javadoc.io/badge2/dev.cjav.spotted/spotted-java/javadoc.svg)](https://javadoc.io/doc/dev.cjav.spotted/spotted-java/0.29.0)
 
 <!-- x-release-please-end -->
 
