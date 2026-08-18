@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.29.2 (2026-08-18)
+
+Full Changelog: [v0.29.1...v0.29.2](https://github.com/cjavdev/spotted-java/compare/v0.29.1...v0.29.2)
+
+### Chores
+
+* **internal:** codegen related update ([126cbc6](https://github.com/cjavdev/spotted-java/commit/126cbc65a8e0c719a9ffc75b1d96a4c1f12f72e1))
+
 ## 0.29.1 (2026-08-14)
 
 Full Changelog: [v0.29.0...v0.29.1](https://github.com/cjavdev/spotted-java/compare/v0.29.0...v0.29.1)

@@ -8,7 +8,7 @@ repositories {
 
 allprojects {
     group = "dev.cjav.spotted"
-    version = "0.29.1" // x-release-please-version
+    version = "0.29.2" // x-release-please-version
 }
 
 subprojects {
